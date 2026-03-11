@@ -1,1 +1,0 @@
-Das Programm ist eine Anwendung zur Verwaltung und Zuteilung von Sportkursen für Schüler. Es kombiniert Excel-Import, Datenbankverwaltung und eine grafische Oberfläche, um Schülerdaten einzulesen, zu speichern und später weiterzuverarbeiten.
